@@ -1,82 +1,64 @@
-<!-- Banner -->
 <p align="center">
-  <img src="assets/img/kaneki.gif" width="55%" alt="Cyber Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=120&section=header&text=AD3NCA&fontColor=64DDBB&fontSize=42&fontAlignY=50" />
 </p>
 
-<h1 align="center">⚡ AD3NCA ⚡</h1>
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=64DDBB&size=22&center=true&vCenter=true&width=600&lines=Red+Team+Developer+%F0%9F%9A%80;Breaking+Barriers%2C+Building+Tools+%F0%9F%94%A5;Always+Learning%2C+Always+Evolving+%F0%9F%94%8A">
-</div>
-
----
-
-## 🚀 About Me
 <p align="center">
-  <em>Developer by day, cyber gremlin by night.  
-  Focused on creating red-team tools, OSINT utilities, and offensive security automation.</em>
+  <b>Red Team Developer · Offensive Security · Automation</b><br/>
+  Building security tools for research, education, and defensive improvement
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=18&center=true&vCenter=true&width=600&lines=Offensive+Security+Research;Red+Team+Tooling;OSINT+Automation;CTF+Development+and+Labs" />
 </p>
 
 ---
 
-## 🧰 **Tech Arsenal**
+## Profile Overview
 
-### 📝 Languages
+Security-focused developer with hands-on experience in red team tooling, OSINT automation, and attack simulation within controlled environments.
+
+I specialize in:
+- Understanding attacker techniques
+- Building realistic security labs
+- Automating reconnaissance and testing workflows
+- Translating offensive insights into defensive improvements
+
+---
+
+## 🛠️ Technical Stack
+
+### Languages
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=64DDBB"/>
+  <img src="https://img.shields.io/badge/PHP-0d1117?style=flat-square&logo=php&logoColor=64DDBB"/>
+  <img src="https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=java&logoColor=64DDBB"/>
+  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=64DDBB"/>
+  <img src="https://img.shields.io/badge/C++-0d1117?style=flat-square&logo=c%2B%2B&logoColor=64DDBB"/>
 </p>
 
-### 🔒 Cybersecurity Tools
+### Security Tooling
 <p align="center">
-  <img src="https://img.shields.io/badge/Nmap-0078D7?style=for-the-badge&logo=linux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Metasploit-3F3F3F?style=for-the-badge&logo=metasploit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6600?style=for-the-badge&logo=burp-suite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nmap-0d1117?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Metasploit-0d1117?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-0d1117?style=flat-square"/>
 </p>
 
-### 🖥️ Operating Systems
+### Platforms
 <p align="center">
-  <img src="https://img.shields.io/badge/Kali_Linux-268BCE?style=for-the-badge&logo=kali-linux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Parrot_OS-1F1F1F?style=for-the-badge&logo=linux&logoColor=green"/>
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kali_Linux-0d1117?style=flat-square&logo=kali-linux&logoColor=64DDBB"/>
+  <img src="https://img.shields.io/badge/Parrot_OS-0d1117?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Ubuntu-0d1117?style=flat-square&logo=ubuntu&logoColor=64DDBB"/>
+  <img src="https://img.shields.io/badge/Windows-0d1117?style=flat-square&logo=windows&logoColor=64DDBB"/>
 </p>
 
 ---
 
-## 📊 **GitHub Stats**
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=IanNarito&layout=compact&langs_count=6&theme=dracula&hide_border=false&card_width=350" height="170" />
-</div>
+## 🧪 Active Work & Research
 
----
-
-## 🧨 **Current Projects**
-
-### 🔥 Offensive Security Tools
-- DDoS testing frameworks  
-- Cloudflare bypass labs  
-- CTF utility scripts  
-- OSINT automation tools  
-- Red-team recon tools  
-- Local botnet simulation environments  
-
----
-
-## 🎯 **Mission**
-<p align="center">
-  <em>Building tools that break limits — but responsibly.  
-  Every project is for learning, research, and sharpening the blade.</em>
-</p>
-
----
-
-## ⚡ Let’s Connect
-<p align="center">
-  <a href="https://github.com/IanNarito"><img height="28" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></a>
-</p>
+```text
+• Offensive security frameworks (lab-based)
+• DDoS behavior analysis & simulation
+• Cloudflare protection research
+• OSINT data collection & automation
+• CTF tooling and challenge environments
+• Red team reconnaissance utilities
